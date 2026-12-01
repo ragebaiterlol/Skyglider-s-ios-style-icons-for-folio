@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item component="ComponentInfo{com.android.chrome/*}" drawable="ic_chrome" />
+    <item component="ComponentInfo{com.google.android.gm/*}" drawable="ic_gmail" />
+    <item component="ComponentInfo{com.google.android.apps.maps/*}" drawable="ic_maps" />
+    <item component="ComponentInfo{com.google.android.apps.photos/*}" drawable="ic_photos" />
+    <item component="ComponentInfo{com.android.settings/*}" drawable="ic_settings" />
+    <item component="ComponentInfo{com.google.android.youtube/*}" drawable="ic_youtube" />
+    <item component="ComponentInfo{com.android.vending/*}" drawable="ic_appstore" />
+    <item component="ComponentInfo{com.google.android.dialer/*}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.android.phone/*}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/*}" drawable="ic_messages" />
+    <item component="ComponentInfo{com.google.android.documentsui/*}" drawable="ic_files" />
+    <item component="ComponentInfo{com.openai.chatgpt/*}" drawable="ic_chatgpt" />
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/*}" drawable="ic_assistant" />
+    <item component="ComponentInfo{com.google.android.calendar/*}" drawable="ic_calendar" />
+    <item component="ComponentInfo{com.google.android.GoogleCamera/*}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.google.android.calculator/*}" drawable="ic_calculator" />
+</resources>
